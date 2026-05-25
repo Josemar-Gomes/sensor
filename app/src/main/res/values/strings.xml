@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    <string name="app_name_full">LISTA DE TAREFAS</string>
+    <string name="no_audio_device">Nenhum dispositivo de áudio detectado</string>
+    <string name="title_activity_main">Lista de Tarefas</string>
+    <string name="action_settings">Configurações</string>
+    <string name="action_add_task">Adicionar Tarefa</string>
+    <string name="action_delete_task">Deletar Tarefa</string>
+    <string name="task_empty_list">Nenhuma tarefa encontrada</string>
+    <string name="task_added">Tarefa adicionada com sucesso</string>
+    <string name="task_deleted">Tarefa deletada com sucesso</string>
+    <string name="confirm_delete">Tem certeza que deseja deletar esta tarefa?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+</resources>
